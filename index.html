@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ban & Pick</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Manrope:wght@200..800&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="background">
+      <button onclick="showInferno()" class="TEST">INFERNO</button>
+      <button onclick="showDust2()" class="TEST">DUST2</button>
+      <button onclick="showAncient()" class="TEST">ANCIENT</button>
+      <button onclick="showNuke()" class="TEST">NUKE</button>
+      <button onclick="showOverpass()" class="TEST">OVERPASS</button>
+      <button onclick="filterMap('Train')" class="TEST">TRAIN</button>
+      <button onclick="showMirage()" class="TEST">MIRAGE</button>
+      <button onclick="showAll()" class="TEST">TEST ALL</button>
+      <div class="name">MAP VETO</div>
+      <div class="veto">
+        <div class="veto1">
+          <div class="team">
+            <div class="logo"></div>
+            <div class="ban">BAN</div>
+          </div>
+          <div class="map">
+            <img class="mapPhoto" src="./images/overpass.avif" alt="" />
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

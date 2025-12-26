@@ -1,0 +1,77 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  font-family: "Bebas Neue", sans-serif;
+}
+.background {
+  background-color: white;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: end;
+}
+.veto {
+  background-color: #191e2d;
+  display: flex;
+  height: 268px;
+  width: 1758px;
+  align-items: center;
+  justify-content: space-evenly;
+  margin-bottom: 50px;
+}
+.veto1 {
+  background-color: aliceblue;
+  display: flex;
+  flex-direction: column;
+  height: 206px;
+  width: 224px;
+  border: 0.5px solid white;
+}
+.team {
+  display: flex;
+  height: 54px;
+  width: 224px;
+  background-color: blue;
+}
+.logo {
+  background-image: url(./images/logo.png);
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  width: 54px;
+  height: 54px;
+  background-color: white;
+}
+.ban {
+  display: flex;
+  background-color: #444444;
+  justify-content: center;
+  align-items: center;
+  width: 172px;
+  color: white;
+  font-size: 32px;
+}
+.map {
+  /* background-image: url(./images/overpass.avif);
+  background-size: cover; */
+  display: flex;
+  height: 152px;
+  color: white;
+
+  font-size: 42px;
+}
+.name {
+  display: flex;
+  width: 150px;
+  height: 54px;
+  background-color: #c4142d;
+  color: white;
+  font-size: 32px;
+  justify-content: center;
+  align-items: center;
+}
+.mapPhoto {
+  height: 152px;
+  width: 224px;
+}
